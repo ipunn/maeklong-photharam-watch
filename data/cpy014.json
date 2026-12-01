@@ -44168,5 +44168,12 @@
     "levelMsl": 0.32,
     "bankMsl": 2.5,
     "status": null
+  },
+  {
+    "scrapedAt": "2026-12-01T22:45:26.030Z",
+    "updatedAt": "2026-12-02T05:30:00+07:00",
+    "levelMsl": 0.3,
+    "bankMsl": 2.5,
+    "status": null
   }
 ]
