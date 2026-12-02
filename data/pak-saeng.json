@@ -9731,5 +9731,75 @@
     "levelMsl": 42.74,
     "bankMsl": 45.8,
     "dischargeM3s": 269.450012
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T01:00:00+07:00",
+    "levelMsl": 42.85,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T02:00:00+07:00",
+    "levelMsl": 42.76,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T03:00:00+07:00",
+    "levelMsl": 42.66,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T04:00:00+07:00",
+    "levelMsl": 42.52,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T05:00:00+07:00",
+    "levelMsl": 42.39,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T06:00:00+07:00",
+    "levelMsl": 42.29,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T07:00:00+07:00",
+    "levelMsl": 42.28,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T08:00:00+07:00",
+    "levelMsl": 42.35,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T09:00:00+07:00",
+    "levelMsl": 42.5,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
+  },
+  {
+    "scrapedAt": "2026-12-02T05:16:28.196Z",
+    "updatedAt": "2026-12-02T10:00:00+07:00",
+    "levelMsl": 42.63,
+    "bankMsl": 45.8,
+    "dischargeM3s": 277.679993
   }
 ]
