@@ -608,5 +608,13 @@
     "storagePercent": 97.21,
     "levelMsl": 178.81,
     "releaseRateM3s": 142.71
+  },
+  {
+    "scrapedAt": "2026-12-02T00:06:23.253Z",
+    "reportedAt": "2026-12-02T00:00:00+07:00",
+    "storageMcm": 17250,
+    "storagePercent": 97.21,
+    "levelMsl": 178.81,
+    "releaseRateM3s": 122.69
   }
 ]
