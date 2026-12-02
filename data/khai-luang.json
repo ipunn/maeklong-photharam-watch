@@ -9696,5 +9696,40 @@
     "levelMsl": 3.25,
     "bankMsl": 9,
     "dischargeM3s": 291.25
+  },
+  {
+    "scrapedAt": "2026-12-02T22:52:54.229Z",
+    "updatedAt": "2026-12-03T01:00:00+07:00",
+    "levelMsl": 2.91,
+    "bankMsl": 9,
+    "dischargeM3s": 237.399994
+  },
+  {
+    "scrapedAt": "2026-12-02T22:52:54.229Z",
+    "updatedAt": "2026-12-03T02:00:00+07:00",
+    "levelMsl": 2.91,
+    "bankMsl": 9,
+    "dischargeM3s": 237.399994
+  },
+  {
+    "scrapedAt": "2026-12-02T22:52:54.229Z",
+    "updatedAt": "2026-12-03T03:00:00+07:00",
+    "levelMsl": 2.91,
+    "bankMsl": 9,
+    "dischargeM3s": 237.399994
+  },
+  {
+    "scrapedAt": "2026-12-02T22:52:54.229Z",
+    "updatedAt": "2026-12-03T04:00:00+07:00",
+    "levelMsl": 2.91,
+    "bankMsl": 9,
+    "dischargeM3s": 237.399994
+  },
+  {
+    "scrapedAt": "2026-12-02T22:52:54.229Z",
+    "updatedAt": "2026-12-03T05:00:00+07:00",
+    "levelMsl": 2.91,
+    "bankMsl": 9,
+    "dischargeM3s": 237.399994
   }
 ]
