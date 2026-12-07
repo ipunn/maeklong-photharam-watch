@@ -13624,5 +13624,14 @@
     "inflowMcm": 1.61,
     "releaseMcm": 1.56,
     "releaseM3s": 433
+  },
+  {
+    "scrapedAt": "2026-12-07T14:59:59.081Z",
+    "reportedAt": "2026-12-07T21:00:00+07:00",
+    "levelMsl": 178.78,
+    "storageMcm": 17237.76,
+    "inflowMcm": 1.9,
+    "releaseMcm": 1.85,
+    "releaseM3s": 514
   }
 ]
