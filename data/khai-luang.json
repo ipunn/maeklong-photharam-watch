@@ -10864,5 +10864,103 @@
     "levelMsl": 3.5,
     "bankMsl": 9,
     "dischargeM3s": 332.5
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T17:00:00+07:00",
+    "levelMsl": 3.54,
+    "bankMsl": 9,
+    "dischargeM3s": 339.100006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T18:00:00+07:00",
+    "levelMsl": 3.59,
+    "bankMsl": 9,
+    "dischargeM3s": 347.350006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T19:00:00+07:00",
+    "levelMsl": 3.64,
+    "bankMsl": 9,
+    "dischargeM3s": 355.600006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T20:00:00+07:00",
+    "levelMsl": 3.67,
+    "bankMsl": 9,
+    "dischargeM3s": 360.549988
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T21:00:00+07:00",
+    "levelMsl": 3.69,
+    "bankMsl": 9,
+    "dischargeM3s": 363.850006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-10T22:00:00+07:00",
+    "levelMsl": 3.7,
+    "bankMsl": 9,
+    "dischargeM3s": 365.5
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T01:00:00+07:00",
+    "levelMsl": 3.64,
+    "bankMsl": 9,
+    "dischargeM3s": 355.600006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T02:00:00+07:00",
+    "levelMsl": 3.6,
+    "bankMsl": 9,
+    "dischargeM3s": 349
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T03:00:00+07:00",
+    "levelMsl": 3.54,
+    "bankMsl": 9,
+    "dischargeM3s": 339.100006
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T04:00:00+07:00",
+    "levelMsl": 3.47,
+    "bankMsl": 9,
+    "dischargeM3s": 327.549988
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T05:00:00+07:00",
+    "levelMsl": 3.4,
+    "bankMsl": 9,
+    "dischargeM3s": 316
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T06:00:00+07:00",
+    "levelMsl": 3.31,
+    "bankMsl": 9,
+    "dischargeM3s": 301.149994
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T07:00:00+07:00",
+    "levelMsl": 3.23,
+    "bankMsl": 9,
+    "dischargeM3s": 287.950012
+  },
+  {
+    "scrapedAt": "2026-12-11T01:56:44.679Z",
+    "updatedAt": "2026-12-11T08:00:00+07:00",
+    "levelMsl": 3.16,
+    "bankMsl": 9,
+    "dischargeM3s": 276.399994
   }
 ]
