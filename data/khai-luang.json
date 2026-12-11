@@ -11060,5 +11060,26 @@
     "levelMsl": 3.14,
     "bankMsl": 9,
     "dischargeM3s": 273.100006
+  },
+  {
+    "scrapedAt": "2026-12-11T22:41:59.097Z",
+    "updatedAt": "2026-12-12T01:00:00+07:00",
+    "levelMsl": 3.1,
+    "bankMsl": 9,
+    "dischargeM3s": 266.5
+  },
+  {
+    "scrapedAt": "2026-12-11T22:41:59.097Z",
+    "updatedAt": "2026-12-12T02:00:00+07:00",
+    "levelMsl": 3.09,
+    "bankMsl": 9,
+    "dischargeM3s": 264.850006
+  },
+  {
+    "scrapedAt": "2026-12-11T22:41:59.097Z",
+    "updatedAt": "2026-12-12T03:00:00+07:00",
+    "levelMsl": 3.08,
+    "bankMsl": 9,
+    "dischargeM3s": 263.200012
   }
 ]
