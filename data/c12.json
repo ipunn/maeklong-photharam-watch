@@ -9518,5 +9518,12 @@
     "levelMsl": 0.19,
     "bankMsl": 2.26,
     "status": null
+  },
+  {
+    "scrapedAt": "2026-12-18T02:36:32.870Z",
+    "updatedAt": "2026-12-18T07:00:00+07:00",
+    "levelMsl": 0.32,
+    "bankMsl": 2.26,
+    "status": null
   }
 ]
