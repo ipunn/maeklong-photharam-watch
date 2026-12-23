@@ -11228,5 +11228,13 @@
     "bankMsl": 16.34,
     "status": null,
     "dischargeM3s": 80
+  },
+  {
+    "scrapedAt": "2026-12-23T03:05:17.835Z",
+    "updatedAt": "2026-12-23T09:00:00+07:00",
+    "levelMsl": 5.37,
+    "bankMsl": 16.34,
+    "status": null,
+    "dischargeM3s": 80
   }
 ]
