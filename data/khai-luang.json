@@ -13047,5 +13047,12 @@
     "levelMsl": 2.7,
     "bankMsl": 9,
     "dischargeM3s": 208
+  },
+  {
+    "scrapedAt": "2026-12-26T14:38:26.318Z",
+    "updatedAt": "2026-12-26T21:00:00+07:00",
+    "levelMsl": 2.75,
+    "bankMsl": 9,
+    "dischargeM3s": 215
   }
 ]
